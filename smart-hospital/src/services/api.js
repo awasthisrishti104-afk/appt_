@@ -1,4 +1,4 @@
-export const API_BASE_URL = "https://onrender.com";
+export const API_BASE_URL = "https://appt-xe43.onrender.com";
 
 export function getAuthToken() {
   return (
