@@ -14,7 +14,7 @@ import {
   Stethoscope,
 } from "lucide-react";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://appt-xe43.onrender.com",
 
 const LOGIN_ROLES = [
   { id: "patient", label: "Patient", icon: UserRound },
