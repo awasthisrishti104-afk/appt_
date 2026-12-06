@@ -10,3 +10,5 @@ psycopg2-binary
 pymysql
 PyJWT
 email-validator
+pwdlib[argon2]
+pwdlib[bcrypt]
