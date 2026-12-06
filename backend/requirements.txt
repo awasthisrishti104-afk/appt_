@@ -8,3 +8,5 @@ python-jose[cryptography]
 python-multipart
 psycopg2-binary
 pymysql
+PyJWT
+email-validator
